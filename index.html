@@ -1,0 +1,283 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>赠你一场烟花 ✦ Happy Birthday</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff7ef;background:#060720;font-family:Georgia,"Songti SC",SimSun,serif}
+main,canvas{position:fixed;inset:0;width:100%;height:100%}
+main{background:radial-gradient(ellipse at 75% 92%,#a458aa66,transparent 50%),radial-gradient(ellipse at 20% 75%,#304fb177,transparent 60%),linear-gradient(#04061c,#16134a 64%,#492970);text-align:center;user-select:none}
+canvas{touch-action:none;cursor:crosshair}
+header,footer,section{position:absolute;left:0;width:100%;pointer-events:none}
+header{top:max(7%,env(safe-area-inset-top));font:11px system-ui;letter-spacing:3px;color:#e5dcff}
+b{display:block;font-size:21px;letter-spacing:10px;padding-left:10px;margin-bottom:6px;color:#ffe7aa;text-shadow:0 0 14px #ffac66}
+section{top:44%;transform:translateY(-50%);transition:opacity .4s}
+h1{margin:0 auto;width:min(96vw,85vh,680px)}
+svg{display:block;width:100%;filter:drop-shadow(0 0 7px #f7acff88)}
+p{letter-spacing:.27em;font:14px system-ui;letter-spacing:3px;color:#ffedfb;margin:14px 0 0}
+footer{bottom:max(6%,env(safe-area-inset-bottom));font:14px/1.6 system-ui;letter-spacing:2px}
+button{pointer-events:auto;cursor:pointer;border-radius:40px;padding:14px 26px;background:#eee4ff15;color:white;border:1px solid #ffffff61;font:inherit;backdrop-filter:blur(14px);box-shadow:0 0 36px #d9b5ff22}
+button:hover{background:#ffffff30}small{display:block;color:#e5dffa;margin:14px auto 0;max-width:94%;letter-spacing:1px}
+
+dialog{background:none;border:0;color:#fff;text-align:center;width:min(96vw,480px);padding:10px;overflow:visible}
+dialog::backdrop{background:#10072855}
+dialog h2{font:normal 25px system-ui;letter-spacing:5px;margin:0}
+dialog svg{width:min(80vw,39vh,336px);margin:0 auto 14px;overflow:visible}
+#fire{transform-origin:150px 82px;animation:flick .35s infinite alternate ease-in-out;filter:drop-shadow(0 0 11px orange)}
+@keyframes flick{to{transform:skewX(6deg) scaleY(.91)}}
+#smoke{opacity:0}
+.out #fire{display:none}
+.out #smoke{animation:drift 2s both}
+@keyframes drift{from{opacity:.8}to{opacity:0;transform:translate(10px,-45px)}}
+dialog[open]{animation:rise .7s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+#level{margin:16px auto;width:145px;background:#ffffff28;border-radius:5px;height:4px}
+#level i{display:block;height:100%;background:#ffe0ac;border-radius:5px;box-shadow:0 0 10px orange;width:0}
+#skip{border:none;background:none;box-shadow:none;font-size:12px;color:#ddd3fa;padding:12px}
+dialog small{font:13px/1.7 system-ui;min-height:44px}
+
+.out h2{
+ position:relative;margin:0 auto;width:max-content;white-space:nowrap;
+ font:900 clamp(24px,min(10.5vw,6.3vh),52px)/1.5 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC","SimHei",sans-serif;
+ letter-spacing:.065em;transform:none;
+ background:linear-gradient(112deg,#ffb1ce 5%,#ffdfa1 32%,#fff4cb 41%,white 48%,#fff 51%,#ffd098 59%,#ffadd4 88%);
+ background-size:260% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(0 2px 0 #ab5379) drop-shadow(0 0 10px #ff97ce99);
+ animation:shine 3s ease-in-out infinite alternate
+}
+@keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
+.out h2:before,.out h2:after,.out h2 em{
+ content:"";position:absolute;width:.7em;height:.9em;left:-.55em;top:.35em;
+ background:#fff5ce;clip-path:polygon(50% 0,59% 40%,100% 50%,59% 58%,50% 100%,41% 58%,0 50%,41% 40%);
+ animation:glint 1.55s ease-in-out infinite alternate
+}
+.out h2:after{left:98%;top:-.24em;animation-delay:-1.2s}
+.out h2 em{left:28%;top:-.28em;font-size:.62em;animation-delay:-.6s}
+.out h2 em+em{left:73%;top:1.55em;animation-delay:-1.6s}
+@keyframes glint{from{transform:scale(.36) rotate(-18deg);opacity:.45}to{transform:scale(1.12) rotate(14deg);opacity:1}}
+</style>
+<main><canvas aria-label="点击夜空放烟花"></canvas><header><b>☆ ☆ ☆ ☆ ☆</b><span>点亮五颗星，解锁惊喜</span></header>
+<section><h1 aria-label="Happy Birthday"><svg viewBox="0 0 360 226">
+<defs><linearGradient id="ink" x2=".25" y2="1"><stop stop-color="#fff1c8"/><stop offset=".5" stop-color="#fffafa"/><stop offset="1" stop-color="#ffbfea"/></linearGradient></defs>
+<g transform="rotate(-8 180 113)" fill="none" stroke="url(#ink)" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M65 43 C50 25 103 1 97 28 L80 88 M64 68 Q81 55 135 54 M139 20 Q124 57 117 86
+M159 62 C149 45 124 89 142 85 Q151 84 161 59 Q151 98 176 66
+M179 58 L164 111 Q177 49 193 59 C205 67 188 92 178 81 Q193 89 210 65
+M212 58 L197 110 Q211 47 226 59 C237 69 220 93 211 81 Q226 89 244 61
+M246 58 Q231 112 264 60 C259 82 248 127 234 111 C222 97 268 90 282 70"/>
+<path d="M49 119 L30 181 M24 133 C10 111 89 88 78 117 Q73 134 41 143 C113 128 52 199 18 174
+M89 153 Q77 196 105 158 M94 137 l1 -2
+M98 180 L109 151 L107 164 Q122 141 126 156
+M148 123 Q116 207 157 157 M128 143 L165 139
+M154 179 Q192 88 173 126 Q165 146 158 165 Q188 130 177 166 Q172 190 199 157
+M219 154 C209 139 185 183 203 178 Q217 175 231 121 Q201 210 241 157
+M261 154 C250 138 226 184 244 178 Q254 175 263 151 Q253 192 281 155
+M283 151 Q267 206 301 152 C296 174 280 227 264 204 C257 189 308 182 334 154"/>
+<path stroke-width="2.4" d="M65 204 Q140 185 233 196 Q198 196 148 207 M286 47 C264 25 294 14 296 36 C313 17 328 41 292 55 Z"/>
+</g><path fill="#ffe5ae" d="M44 37q2 15 13 16Q46 55 44 70Q42 55 31 53Q42 51 44 37M318 85q2 11 10 12Q320 99 318 110Q316 99 308 97Q316 95 318 85"/></svg></h1><p>愿你这一岁，自由又尽兴</p></section>
+<footer><button>✧　开启手势烟花</button><small aria-live="polite">轻点放烟花 · 划过夜空连放</small></footer><video muted playsinline hidden></video></main>
+<dialog id="cake"><h2>许个愿吧</h2>
+<svg viewBox="0 0 300 267" aria-label="草莓奶油蛋糕和一支蜡烛">
+<defs>
+<linearGradient id="pink"><stop stop-color="#de789d"/><stop offset=".45" stop-color="#ffd4d8"/><stop offset="1" stop-color="#dc74a1"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ffb359" stop-opacity=".62"/><stop offset="1" stop-color="#ff9055" stop-opacity="0"/></radialGradient>
+<g id="berry"><path fill="#fa496c" d="M0 -21Q-31 7 0 13Q31 7 0 -21"/><path stroke="#ffe7ad" stroke-width="2" stroke-linecap="round" d="M0 -9v2M-6 -2v2M6 -2v2M0 5v1"/></g>
+</defs>
+<ellipse cx="150" cy="222" rx="127" ry="31" fill="#a993db"/>
+<ellipse cx="150" cy="216" rx="129" ry="30" fill="#f8edff"/>
+<path fill="url(#pink)" d="M48 151H252V207C252 246 48 246 48 207Z"/>
+<path fill="none" stroke="#fff0dc" stroke-width="7" d="M48 193C48 230 252 230 252 193"/>
+<path fill="#fff1df" d="M45 147H255V170Q247 188 239 174Q226 163 220 189Q210 202 201 185Q190 171 178 191Q163 205 152 188Q140 177 129 195Q116 215 106 189Q101 173 87 184Q76 196 68 174Q63 166 58 177Q45 185 45 165Z"/>
+<ellipse cx="150" cy="147" rx="105" ry="31" fill="#fffaf0"/>
+<use href="#berry" x="75" y="144"/><use href="#berry" x="111" y="132"/><use href="#berry" x="189" y="132"/><use href="#berry" x="225" y="144"/>
+<rect x="142" y="91" width="16" height="58" rx="4" fill="#b499ff"/>
+<path stroke="white" stroke-width="5" d="M142 107l16 -10M142 123l16 -10M142 139l16 -10"/>
+<path stroke="#714050" stroke-width="3" d="M150 92v-13"/>
+<use href="#berry" x="109" y="159"/><use href="#berry" x="191" y="159"/>
+<path id="smoke" stroke="#fff" stroke-width="3" fill="none" d="M150 80q-16 -15 0 -30t0 -30"/>
+<g id="fire"><circle cx="150" cy="65" r="78" fill="url(#aura)"/><path fill="#ffad39" d="M150 84Q123 78 152 34Q177 78 150 84"/><path fill="#fff9be" d="M150 84Q135 80 151 54Q165 80 150 84"/></g>
+</svg>
+<div id="level"><i></i></div><button id="listen">开启麦克风吹蜡烛</button>
+<small id="tip" aria-live="polite">声音仅在本机分析，不录音、不上传</small>
+<button id="skip">返回夜空</button></dialog>
+<script>
+const $=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('2d'),btn=$('button'),hint=$('small'),v=$('video'),rand=Math.random,pi=Math.PI*2
+let w,h,stars=[],sparks=[],rockets=[],last=0,restore,count=0
+function resize(){
+ w=innerWidth;h=innerHeight;let d=Math.min(devicePixelRatio,2)
+ c.width=w*d;c.height=h*d;g.scale(d,d)
+ stars=Array.from({length:Math.min(1700,500+w*h/1300)},()=>[rand()*w,rand()*h,rand()**5*1.4+.35,rand()*pi])
+}
+onresize=resize;resize()
+function dot(x,y,r){g.beginPath();g.arc(x,y,r,0,pi);g.fill()}
+let finale=false,hold=null
+function shoot(x,y,heart=false){
+ rockets.push({x,y:Math.max(h*.19,Math.min(y,h*.64)),start:w*(.28+rand()*.44),t:0,hue:[324,32,182,255,6][Math.floor(rand()*5)],heart})
+}
+function launch(x,y){
+ if(cake.open)return
+ $('section').style.opacity=0;clearTimeout(restore)
+ if(!finale){
+ count++
+ $('b').textContent=Array.from({length:5},(_,i)=>i<count?'★':'☆').join(' ')
+ shoot(x,y,count===3)
+ if(count===5){
+ finale=true
+ $('span').textContent='生日快乐，今天你是主角'
+ ;[.18,.82,.32,.68,.5].forEach((u,i)=>setTimeout(()=>shoot(w*u,h*[.48,.42,.26,.31,.41][i],i===4),550+i*410))
+ setTimeout(()=>{
+ showCake()
+ },5400)
+ return
+ }
+ }else{shoot(x,y);return}
+ restore=setTimeout(()=>$('section').style.opacity=1,3100)
+}
+c.onpointerdown=e=>{hold={x:e.clientX,y:e.clientY};launch(hold.x,hold.y)}
+c.onpointermove=e=>{
+ if(!hold||!e.buttons)return
+ if(Math.hypot(e.clientX-hold.x,e.clientY-hold.y)>Math.min(w,h)*.27)c.onpointerdown(e)
+}
+c.onpointercancel=c.onpointerup=()=>hold=null
+function burst(b){
+ let scale=Math.min(w,h)*(b.heart?.48:.69)
+ for(let i=0;i<240;i++){
+ let a=i*pi/240,r=scale*(i%3?.8+.2*rand():.16+.52*rand()),x=r*Math.cos(a),y=r*Math.sin(a)
+ if(b.heart){x=scale*Math.sin(a)**3;y=-scale*(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))/16}
+ sparks.push({x:b.x,y:b.y,u:x*2.45,v:y*2.45,t:0,life:1.55+rand()*1.35,color:'hsl('+(b.hue+rand()*36)+' 100% '+(65+rand()*30)+'%)'})
+ }
+ if(sparks.length>2160)sparks.splice(0,240)
+}
+const halo=document.createElement('canvas')
+halo.width=halo.height=64
+const light=halo.getContext('2d'),fade=light.createRadialGradient(32,32,0,32,32,32)
+fade.addColorStop(0,'#ffeaff');fade.addColorStop(.24,'#efaaff66');fade.addColorStop(1,'#be86ff00')
+light.fillStyle=fade;light.fillRect(0,0,64,64)
+function frame(ms){
+ let dt=Math.min(.1,(ms-last)/1000),t=ms/1000;last=ms
+ g.clearRect(0,0,w,h);g.globalCompositeOperation='lighter'
+ g.fillStyle='#eedbff'
+ for(let s of stars){
+ let [x,y,r,a]=s;s[1]=(y-dt*r*6+h)%h;x+=Math.sin(t*.4+a)*8
+ g.globalAlpha=.48+.37*Math.sin(a+t*r);dot(x,y,r)
+ if(r>1.55){g.globalAlpha*=.7;g.drawImage(halo,x-11,y-11,22,22)}
+ }
+ rockets=rockets.filter(b=>{
+ b.t+=dt*2.25;g.fillStyle='#ffe3ba'
+ for(let j=0;j<32;j++){let k=1-Math.pow(1-Math.max(0,b.t-j*.005),2);g.globalAlpha=(1-j/32)**2;dot(b.start+(b.x-b.start)*k,h+(b.y-h)*k,2.2-j*.05)}
+ if(b.t>=1){burst(b);return false}return true})
+ sparks=sparks.filter(p=>{
+ p.t+=dt;if(p.t>=p.life)return false
+ let f=1-p.t/p.life;p.u*=Math.exp(-2*dt);p.v=p.v*Math.exp(-2*dt)+95*dt
+ p.x+=p.u*dt;p.y+=p.v*dt
+ g.strokeStyle=g.fillStyle=p.color;g.globalAlpha=f*(p.t<.7?1:.35+rand()*.65)
+ let alpha=g.globalAlpha
+ for(let j=0;j<5;j++){
+ let tail=Math.min(.07,p.t/5)
+ g.globalAlpha=alpha*(1-j*.2)
+ g.beginPath();g.moveTo(p.x-p.u*tail*j,p.y-p.v*tail*j)
+ g.lineTo(p.x-p.u*tail*(j+1),p.y-p.v*tail*(j+1))
+ g.lineWidth=(2.6-j*.45)*f;g.stroke()
+ }
+ g.globalAlpha=alpha;dot(p.x,p.y,2.2*f);g.drawImage(halo,p.x-13*f,p.y-13*f,26*f,26*f);return true})
+ requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame)
+const base='https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/'
+let model,stream,armed=false,closed=0,session=0
+function detect({multiHandLandmarks:all}){
+ let a=all?.[0];if(!stream)return
+ if(!a){armed=false;closed=0;hint.textContent='请在镜头前张开手掌';return}
+ let dist=i=>Math.hypot(a[i].x-a[0].x,a[i].y-a[0].y)
+ let fingers=[8,12,16,20].filter(i=>dist(i)>dist(i-2)*1.13).length
+ if(fingers>=3)armed=true
+ closed=fingers===0?closed+1:0
+ if(armed&&closed>=2){launch((1-a[9].x)*w,a[9].y*h);armed=false}
+ hint.textContent=armed?'握拳，让烟花绽放':'张开手掌，准备下一朵烟花'
+}
+function stop(msg){
+ session++;stream?.getTracks().forEach(track=>track.stop());stream=null;v.srcObject=null;armed=false;closed=0
+ btn.textContent='✧　开启手势烟花';hint.textContent=msg
+}
+btn.onclick=async()=>{
+ if(stream||btn.dataset.loading){delete btn.dataset.loading;return stop('摄像头已关闭，点击夜空也能放烟花')}
+ const id=++session
+ btn.dataset.loading='1';btn.textContent='取消开启';hint.textContent='正在准备摄像头和手势识别…'
+ try{
+ let input=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:640,height:480},audio:false})
+ if(session!==id){input.getTracks().forEach(t=>t.stop());return}
+ stream=input;v.srcObject=input;await v.play()
+ if(!window.Hands)await new Promise((ok,fail)=>{let s=document.createElement('script');s.src=base+'hands.js';s.onload=ok;s.onerror=fail;document.head.append(s)})
+ if(session!==id)return
+ if(!model){model=new Hands({locateFile:f=>base+f});model.setOptions({maxNumHands:1,modelComplexity:0,minDetectionConfidence:.65,minTrackingConfidence:.6});model.onResults(detect)}
+ delete btn.dataset.loading;btn.textContent='关闭摄像头'
+ while(id===session){await model.send({image:v});await new Promise(r=>setTimeout(r,45))}
+ }catch(e){if(id===session){delete btn.dataset.loading;stop(stream?'手势模型加载失败，请检查网络或点击夜空':'摄像头不可用，请检查权限或点击夜空')}}
+}
+onpagehide=()=>{muteMic();delete btn.dataset.loading;stop('点击夜空放烟花')}
+
+const cake=$('#cake'),listen=$('#listen'),tip=$('#tip'),bar=$('#level i')
+let mic,ctx,run=0
+function muteMic(){
+ run++;mic?.getTracks().forEach(t=>t.stop());mic=null
+ ctx?.close().catch(()=>{});ctx=null
+}
+function showCake(){
+ delete btn.dataset.loading;stop('轻点放烟花 · 划过夜空连放')
+ $('header').hidden=$('footer').hidden=true
+ cake.className='';$('h2').textContent='许个愿吧';bar.style.width='0%'
+ tip.textContent='声音仅在本机分析，不录音、不上传'
+ listen.textContent='开启麦克风吹蜡烛';cake.showModal()
+}
+cake.onclose=()=>{
+ muteMic();finale=false;count=0;hold=null
+ $('header').hidden=$('footer').hidden=false
+ $('b').textContent='☆ ☆ ☆ ☆ ☆';$('span').textContent='再许一个愿望'
+ $('p').textContent='愿你的热爱都有回响';$('section').style.opacity=1
+}
+$('#skip').onclick=()=>cake.close()
+function extinguish(){
+ muteMic();cake.className='out';bar.style.width='100%'
+ $('h2').textContent='张总生日快乐';$('h2').append(document.createElement('em'),document.createElement('em'));tip.textContent='愿你刚才许下的心愿，都慢慢实现。'
+ listen.textContent='再看一场烟花';$('#skip').hidden=true
+ ;[.2,.8,.5].forEach((x,i)=>setTimeout(()=>shoot(x*w,h*.27,i===2),450*i))
+}
+listen.onclick=async()=>{
+ if(cake.className==='out'){$('#skip').hidden=false;cake.close();return}
+ if(ctx){muteMic();listen.textContent='重新开启麦克风';tip.textContent='麦克风已关闭';return}
+ let id=++run
+ try{
+ ctx=new (window.AudioContext||window.webkitAudioContext)()
+ const ac=ctx;await ac.resume()
+ if(id!==run)return
+ listen.textContent='关闭麦克风';tip.textContent='请允许麦克风访问'
+ const input=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}})
+ if(id!==run){input.getTracks().forEach(t=>t.stop());return}
+ mic=input
+ const a=ac.createAnalyser();a.fftSize=2048;a.smoothingTimeConstant=.18
+ ac.createMediaStreamSource(input).connect(a)
+ let wave=new Float32Array(a.fftSize),freq=new Float32Array(a.frequencyBinCount)
+ let start=performance.now(),last=start,noise=.025,score=0
+ tip.textContent='正在听周围的声音，请稍等一下…'
+ function sample(now){
+ if(id!==run)return
+ let dt=Math.min(80,now-last);last=now
+ a.getFloatTimeDomainData(wave);a.getFloatFrequencyData(freq)
+ let rms=Math.sqrt(wave.reduce((n,x)=>n+x*x,0)/wave.length)
+ if(now-start<850)noise=Math.min(noise,rms)
+ else{
+ tip.textContent='对着手机麦克风，持续吹一口气'
+ let peak=-120,bins=0
+ for(let i=2;i<300;i++)peak=Math.max(peak,freq[i])
+ for(let i=2;i<300;i++)if(freq[i]>peak-32)bins++
+ let windy=rms>Math.max(.009,noise*2.5)&&bins>=18
+ score=Math.max(0,score+(windy?dt:-dt*1.6))
+ bar.style.width=Math.min(100,score/4.5)+'%'
+ if(score>=450){extinguish();return}
+ }
+ requestAnimationFrame(sample)
+ }
+ requestAnimationFrame(sample)
+ }catch(e){if(id===run){muteMic();tip.textContent='无法使用麦克风，请在 HTTPS 页面允许麦克风权限后重试';listen.textContent='重试'}}
+}
+cake.addEventListener('close',()=>$('#skip').hidden=false)
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&ctx)listen.click()})
+</script></html>
+
+
